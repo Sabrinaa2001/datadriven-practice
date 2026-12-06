@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/major_summit_4334), commit
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Easy | 2026-10-28 |
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-10-28 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-27 |
-| [Still Standing](./practice/sql/still-standing) | SQL | Medium | 2026-10-27 |
+| [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-10-27 |
 | [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Easy | 2026-10-27 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-27 |
 
