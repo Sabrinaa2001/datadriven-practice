@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/major_summit_4334), commit
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-10-28 |
-| [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-10-28 |
+| [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-10-28 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-10-28 |
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-10-28 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-27 |
